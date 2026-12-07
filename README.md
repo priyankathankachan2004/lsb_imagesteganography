@@ -1,4 +1,4 @@
-#LSB Image Steganography
+LSB Image Steganography
 
 Project Overview: LSB Image Steganography project is designed to hide secret text or data inside digital images by modifying the least significant bits of pixel values and accurately extracting the concealed information.
 
